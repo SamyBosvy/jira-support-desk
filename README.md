@@ -11,6 +11,8 @@ Both are modelled on the EU/UK complaints process I ran as Complaints Manager at
 
 ## Zendesk AI layer: at a glance
 
+▶️ **[Watch the 4-minute video walkthrough](https://www.loom.com/share/efe43e99766047f5a5f98fccb617a0f5)**: the AI agent live, triage routing a chargeback, and the copilot handling a held payout.
+
 - **AI agent (messaging):** answers payout, refund and account questions from six help center articles, discloses that it is an AI, refuses financial advice, and hands complaints to a human with clear timelines.
 - **AI triage and routing:** detects topic and sentiment; chargebacks, refunds and complaints go to a Disputes & Complaints team, and very negative ones are set to Urgent automatically.
 - **Agent copilot (auto assist):** a "Payout delayed" procedure guides agents step by step; for a held payout it proposes the reply, raises priority and routes the ticket, applied on one Approve.

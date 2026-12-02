@@ -4,6 +4,8 @@ The same fictional fintech as the [Jira support desk](../README.md), rebuilt on 
 
 > Northwind Payments is an invented brand. All tickets, merchants and IDs are fictional.
 
+▶️ **[Watch the 4-minute video walkthrough](https://www.loom.com/share/efe43e99766047f5a5f98fccb617a0f5)**
+
 ## The business problem
 
 Most merchant contacts are repetitive (when is my payout coming, how do I refund a customer, how do I reset my password), but some carry real risk: chargebacks, angry customers, complaints with regulatory deadlines, and questions that drift into financial advice. The goal was to let AI resolve the repetitive part, get the risky part in front of the right people fast, and keep humans in control of anything sensitive.
